@@ -1,7 +1,7 @@
 {
   "name": "Payment approval",
   "shortName": "Payments",
-  "live": "https://humuhumu33.github.io/prism-payment-template-fit/",
+  "live": "https://trinityinvestor.github.io/prism-payment-template-fit/",
   "purpose": "Decides whether a payment request is approved. Send a role (clerk or manager), an amount and a limit; it answers approved or refused, and invalid request for anything else.",
   "inputLabel": "Role, amount and limit",
   "placeholder": "clerk 250 1000",
@@ -73,13 +73,13 @@
   "attestations": {
     "proof": {
       "id": "57bf066e44c622a5a7ac8a678ce25066a87f5302901f08cbd7c6f2b1775c02a5",
-      "url": "https://github.com/humuhumu33/prism-payment-template-fit/actions/workflows/bootstrap.yml"
+      "url": "https://github.com/trinityinvestor/prism-payment-template-fit/actions/workflows/bootstrap.yml"
     },
     "build": {
       "id": "printed by prismpm verify in every pages run",
-      "url": "https://github.com/humuhumu33/prism-payment-template-fit/actions/workflows/pages.yml"
+      "url": "https://github.com/trinityinvestor/prism-payment-template-fit/actions/workflows/pages.yml"
     }
   },
-  "repository": "https://github.com/humuhumu33/prism-payment-template-fit",
-  "report": "https://github.com/humuhumu33/prism-payment-template-fit/blob/main/TEMPLATE-VERIFICATION.md"
+  "repository": "https://github.com/trinityinvestor/prism-payment-template-fit",
+  "report": "https://github.com/trinityinvestor/prism-payment-template-fit/blob/main/TEMPLATE-VERIFICATION.md"
 }
